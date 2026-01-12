@@ -13,7 +13,7 @@ app.get('/health', (req, res) => {
 });
 
 app.get('/', (req, res) => {
-  res.render('index', { title: 'Habib Ullah Khan' });
+  res.render('index', { title: 'CICD pipeline' });
 });
 
 
